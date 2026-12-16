@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="atmosphere" cx="35%" cy="30%" r="75%"><stop stop-color="#e6c88f"/><stop offset=".52" stop-color="#c79756"/><stop offset="1" stop-color="#795b39"/></radialGradient>
+    <clipPath id="disc"><circle cx="166" cy="157" r="89"/></clipPath>
+    <linearGradient id="shade"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#3e432f" stop-opacity=".5"/></linearGradient>
+  </defs>
+  <circle cx="166" cy="157" r="126" stroke="#c9d4ca" stroke-dasharray="2 6"/>
+  <circle cx="166" cy="157" r="109" stroke="#d7dcd0"/>
+  <path d="M25 157h282M166 15v282" stroke="#d9dfd4"/>
+  <circle cx="166" cy="157" r="89" fill="url(#atmosphere)"/>
+  <g clip-path="url(#disc)" stroke="#f8e0ad" stroke-opacity=".35">
+    <path d="M60 110c60 15 120-18 215-2M55 125c63 22 152-17 222 1M55 145c69 19 147-16 222 0M55 166c75 16 146-8 223 6M55 186c73 13 137 0 222 9M65 206c75 10 124 0 202 11" stroke-width="6"/>
+    <path d="M55 137c70 20 152-19 222 2M55 178c70 15 151-6 222 6M70 224c70 9 128 0 190 8" stroke-width="2"/>
+    <circle cx="166" cy="157" r="89" fill="url(#shade)" stroke="none"/>
+  </g>
+  <ellipse cx="166" cy="157" rx="153" ry="46" transform="rotate(-30 166 157)" stroke="#6e8c7b" stroke-opacity=".8"/>
+  <circle cx="45" cy="216" r="7" fill="#44685e"/>
+  <circle cx="260" cy="71" r="4" fill="#a47645"/>
+</svg>
