@@ -1,0 +1,143 @@
+{
+  "name": "Bowen Fan",
+  "role": "Skinner Postdoctoral Fellow",
+  "department": "Department of Earth & Planetary Sciences",
+  "institution": "Yale University",
+  "email": "bowen.fan@yale.edu",
+  "site_url": "https://bowen27.github.io",
+  "updated": "December 2026",
+  "headline": "Understanding climates across worlds.",
+  "intro": "I study planetary atmospheres and climate, from the hydrological cycles of Titan and early Mars to the extreme climates of rocky exoplanets.",
+  "about": [
+    "I am a Skinner Postdoctoral Fellow at Yale University. My research brings together planetary science and climate dynamics to understand how radiation, atmospheric circulation, and phase transitions shape different worlds.",
+    "My current work explores heat transport in planetary atmospheres, Titan’s atmospheric circulation, and episodic convection. I use theory and numerical models to connect these processes across planets.",
+    "I received my Ph.D. in Geophysical Sciences from the University of Chicago in June 2025 and joined Yale in July 2025. Before that, I studied at Yuanpei College, Peking University, where I earned a B.S. in Physics in 2019."
+  ],
+  "profiles": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=uZMd4SAAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-7652-9758"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bowen-fan-9129b9162"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/bowen27"
+    },
+    {
+      "label": "Yale profile",
+      "url": "https://earth.yale.edu/profile/bowen-fan"
+    }
+  ],
+  "cv": {
+    "path": "assets/Bowen-Fan-CV.pdf",
+    "date": "October 2026"
+  },
+  "research": [
+    {
+      "number": "01",
+      "title": "Titan & atmospheric transport",
+      "text": "How does the altitude of sunlight absorption shape heat transport? I investigate planetary circulation, Titan’s winds, and the emergence of episodic convection.",
+      "tag": "Circulation · Heat transport · Convection"
+    },
+    {
+      "number": "02",
+      "title": "Dry worlds & hydrological cycles",
+      "text": "How do climates change as a planet dries? My work examines transitions in hydrological cycles and the links between greenhouse warming, topography, and surface temperature.",
+      "tag": "Early Mars · Titan · Hydrology"
+    },
+    {
+      "number": "03",
+      "title": "Climate extremes & habitability",
+      "text": "What determines the limits of a planet’s climate? I study runaway greenhouse and cloud feedbacks, with contributions to research on snowball Earth, lava exoplanets, and future Mars.",
+      "tag": "Climate feedbacks · Rocky exoplanets"
+    }
+  ],
+  "manuscripts": [
+    {
+      "title": "Sunlight Absorption Aloft Shifts Meridional Heat Transport Into Middle Atmospheres",
+      "authors": "B. Fan, J. M. Battalio, and J. M. Lora",
+      "status": "In preparation"
+    },
+    {
+      "title": "Topographically Forced Stationary Waves Can Explain the Near-Surface Zonal Winds Observed by Huygens on Titan",
+      "authors": "S. Han, S. Rafkin, J. M. Battalio, B. Fan, and J. M. Lora",
+      "status": "Under review"
+    },
+    {
+      "title": "Reduced-Order Coupled Oscillator Model for the Emergence of Episodic Convection",
+      "authors": "S. Han, S. Kim, B. Fan, J. Vialard, A. V. Fedorov, and J. M. Lora",
+      "status": "Under review"
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "title": "Atmospheric Dynamics of IR-Active Particles Released From Mars’ Surface",
+      "authors": "M. I. Richardson, S. Ansari, B. Fan, R. Ramirez, H. Mohseni, M. A. Mischna, M. H. Hecht, L. J. Steele, F. Sharipov, and E. S. Kite",
+      "journal": "Geophysical Research Letters",
+      "doi": "10.1029/2025GL121051"
+    },
+    {
+      "year": 2025,
+      "title": "Extreme Weather Variability on Hot Rocky Exoplanet 55 Cancri e Explained by Magma Temperature-Cloud Feedback",
+      "authors": "K. Loftus, Y. Luo, B. Fan, and E. S. Kite",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.2423473122"
+    },
+    {
+      "year": 2024,
+      "title": "Climate Bistability at the Inner Edge of the Habitable Zone due to Runaway Greenhouse and Cloud Feedbacks",
+      "authors": "B. Fan, D. Yang, and D. S. Abbot",
+      "journal": "The Astrophysical Journal Letters",
+      "doi": "10.3847/2041-8213/ad7789"
+    },
+    {
+      "year": 2024,
+      "title": "Resilience of Snowball Earth to Stochastic Events",
+      "authors": "G. Chaverot, A. Zorzi, X. Ding, J. Itcovitz, B. Fan, S. Bhatnagar, A. Ji, R. J. Graham, and T. Mittal",
+      "journal": "Geophysical Research Letters",
+      "doi": "10.1029/2024GL109512"
+    },
+    {
+      "year": 2023,
+      "title": "Why Are Mountaintops Cold? The Transition of Surface Lapse Rate on Dry Planets",
+      "authors": "B. Fan, M. F. Jansen, M. A. Mischna, and E. S. Kite",
+      "journal": "Geophysical Research Letters",
+      "doi": "10.1029/2023GL106683"
+    },
+    {
+      "year": 2022,
+      "title": "Changing Spatial Distribution of Water Flow Charts Major Change in Mars’s Greenhouse Effect",
+      "authors": "E. S. Kite, M. A. Mischna, B. Fan, A. M. Morgan, S. A. Wilson, and M. I. Richardson",
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.abo5894"
+    },
+    {
+      "year": 2021,
+      "title": "Reducing Surface Wetness Leads to Tropical Hydrological Cycle Regime Transition",
+      "authors": "B. Fan, Z. Tan, T. A. Shaw, and E. S. Kite",
+      "journal": "Geophysical Research Letters",
+      "doi": "10.1029/2020GL090746"
+    },
+    {
+      "year": 2019,
+      "title": "Roles of Dynamic Forcings and Diabatic Heating in Summer Extreme Precipitation in East China and the Southeastern United States",
+      "authors": "J. Nie and B. Fan",
+      "journal": "Journal of Climate",
+      "doi": "10.1175/JCLI-D-19-0188.1"
+    }
+  ],
+  "portrait": {
+    "path": "assets/bowen-fan-waterfall.png",
+    "alt": "Bowen Fan beside a waterfall",
+    "width": 1122,
+    "height": 1402
+  }
+}
