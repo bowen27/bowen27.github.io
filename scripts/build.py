@@ -80,11 +80,12 @@ def build(output):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(data['name'])} | Planetary Climate &amp; Atmospheric Dynamics</title>
+  <title>{esc(data['name'])} | Planetary Climate Scientist at Yale</title>
+  <meta name="google-site-verification" content="iU6C_OAwi--djawG5KPpHCjmtPrvNBG5Keah-M8BIZ0">
   <meta name="description" content="{esc(data['intro'])} {esc(data['role'])}, {esc(data['institution'])}.">
   <meta name="theme-color" content="#215d55">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="{esc(data['name'])} — Planetary Climate &amp; Atmospheric Dynamics">
+  <meta property="og:title" content="{esc(data['name'])} | Planetary Climate Scientist at Yale">
   <meta property="og:description" content="{esc(data['intro'])}">
   <meta property="og:url" content="{esc(base)}/">
   <link rel="canonical" href="{esc(base)}/">
